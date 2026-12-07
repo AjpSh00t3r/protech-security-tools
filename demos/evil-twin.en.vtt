@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00.300 --> 00:05.800
+Here's NetHunter: a full Kali Linux install, rooted, on a OnePlus 7 Pro.
+
+00:06.000 --> 00:10.300
+wlan1 is the Alfa card, on the phone's USB-C port.
+
+00:10.300 --> 00:14.900
+That 00:C0:CA prefix means Alfa hardware.
+
+00:15.500 --> 00:19.800
+Here's the whole attack. Seven lines.
+Same network name as my lab hotspot, same channel.
+
+00:19.800 --> 00:26.100
+One difference: the real one needs a password.
+This one is wide open.
+
+00:31.000 --> 00:35.700
+hostapd brings it up, and we're live.
+There are now two Lab-Hotspots in the air.
+
+00:36.500 --> 00:40.500
+Your phone remembers networks by name.
+Show it a familiar name, and it can be tempted to connect,
+
+00:40.500 --> 00:45.000
+and everything you send goes through the attacker.
+
+00:47.800 --> 00:48.600
+There it is.
+
+00:49.100 --> 00:52.600
+Right name. Wrong security, wrong MAC. Flagged.
+
+00:52.700 --> 00:55.400
+Kill the twin, and it's gone as fast as it appeared.
+
+00:56.300 --> 01:00.000
+The detector already knows the real network's
+address and security.
+
+01:00.000 --> 01:04.400
+Anything using that name with the wrong fingerprint gets caught.
